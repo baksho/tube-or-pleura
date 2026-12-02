@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+drain_cf_v4/
+results/
+*.zip
+.ipynb_checkpoints/

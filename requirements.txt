@@ -1,0 +1,12 @@
+# versions used for the offline tests; Kaggle notebook pins transformers==5.24.1
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.5
+torch>=2.4
+torchvision
+torchxrayvision>=1.3
+transformers==5.24.1
+accelerate
+pydicom>=3.0
+pillow
